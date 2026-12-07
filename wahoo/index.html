@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f3f4f6">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Tesla Model Y 와후의 정비 주기와 비용을 이 기기에 기록합니다.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="와후">
+  <title>와후 정비</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./icon-180.png" sizes="180x180">
+  <script src="./theme-boot.js"></script>
+  <link rel="stylesheet" href="./styles.css">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div>
+        <p class="brand">Tesla Model Y</p>
+        <h1 id="nickname">와후</h1>
+      </div>
+      <button type="button" class="odo" id="odo-btn">
+        <span class="odo-kicker">주행거리</span>
+        <span class="odo-value" id="odo-value">입력</span>
+        <span class="odo-date" id="odo-date">아직 없음</span>
+      </button>
+    </header>
+    <main id="main">
+      <noscript>
+        <p class="empty">정비 기록을 보려면 자바스크립트를 켜 주세요. 데이터는 이 기기에만 저장됩니다.</p>
+      </noscript>
+    </main>
+  </div>
+  <nav class="tabs" aria-label="메뉴">
+    <button type="button" data-route="home">현황</button>
+    <button type="button" data-route="log">기록</button>
+    <button type="button" data-route="items">항목</button>
+    <button type="button" data-route="settings">설정</button>
+  </nav>
+  <dialog id="sheet" class="sheet"></dialog>
+  <p id="toast" class="toast" role="status" hidden></p>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
