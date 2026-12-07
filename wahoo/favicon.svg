@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="와후">
+  <rect width="64" height="64" rx="14" fill="#141416"/>
+  <path d="M18 38.5h28.5c1.4 0 2.2-1.6 1.4-2.8L43.2 28c-.7-1.2-2-2-3.4-2H27.2c-1.2 0-2.3.6-3 1.6L20.6 33H18" fill="#f4f5f7"/>
+  <path d="M27.6 27.2h11.2l3.2 6.2H25.2z" fill="#141416"/>
+  <rect x="12" y="36" width="40" height="8" rx="3" fill="#f4f5f7"/>
+  <circle cx="22" cy="45.5" r="5.2" fill="#f4f5f7"/>
+  <circle cx="22" cy="45.5" r="2.3" fill="#141416"/>
+  <circle cx="44" cy="45.5" r="5.2" fill="#f4f5f7"/>
+  <circle cx="44" cy="45.5" r="2.3" fill="#141416"/>
+  <circle cx="44" cy="45.5" r="1" fill="#e11d2e"/>
+</svg>
